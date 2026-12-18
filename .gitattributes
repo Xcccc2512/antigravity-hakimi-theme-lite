@@ -1,0 +1,36 @@
+# Cross-platform line-ending & binary policy (prevents macOS CRLF /bin/sh^M failures & Windows git churn)
+* text=auto eol=lf
+
+# macOS / POSIX shell scripts & LaunchAgent helpers MUST always be LF
+*.sh text eol=lf
+*.command text eol=lf
+
+# Source, config & documentation files normalized to LF
+*.mjs text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.cs text eol=lf
+
+# Windows batch, VBScript & PowerShell scripts use CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.vbs text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary media & archives
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.mp4 binary
+*.webm binary
+*.wav binary
+*.ico binary
+*.icns binary
+*.zip binary
+*.exe binary

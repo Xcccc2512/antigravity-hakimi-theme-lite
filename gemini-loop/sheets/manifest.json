@@ -1,0 +1,1389 @@
+{
+  "layoutVersion": "wide-3x2-v2",
+  "cols": 8,
+  "rows": 6,
+  "framesPerSheet": 48,
+  "frames": 96,
+  "frameW": 600,
+  "frameH": 400,
+  "aspect": 1.5,
+  "restFile": "rest.png",
+  "clips": {
+    "idle": {
+      "files": [
+        "idle_0.webp",
+        "idle_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "click_happy": {
+      "files": [
+        "click_happy_0.webp",
+        "click_happy_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "click_shy": {
+      "files": [
+        "click_shy_0.webp",
+        "click_shy_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "click_tickle": {
+      "files": [
+        "click_tickle_0.webp",
+        "click_tickle_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "click_tsundere": {
+      "files": [
+        "click_tsundere_0.webp",
+        "click_tsundere_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "click_wave": {
+      "files": [
+        "click_wave_0.webp",
+        "click_wave_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "drag": {
+      "files": [
+        "drag_0.webp",
+        "drag_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "eat_token": {
+      "files": [
+        "eat_token_0.webp",
+        "eat_token_1.webp"
+      ],
+      "duration": 8,
+      "fps": 12
+    },
+    "move_step": {
+      "files": [
+        "move_step_0.webp",
+        "move_step_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "turn": {
+      "files": [
+        "turn_0.webp",
+        "turn_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "work_think": {
+      "files": [
+        "work_think_0.webp",
+        "work_think_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "work_tool": {
+      "files": [
+        "work_tool_0.webp",
+        "work_tool_1.webp"
+      ],
+      "duration": 7.917,
+      "fps": 12.13
+    },
+    "work_wait": {
+      "files": [
+        "work_wait_0.webp",
+        "work_wait_1.webp"
+      ],
+      "duration": 8,
+      "fps": 12
+    },
+    "work_result": {
+      "files": [
+        "work_result_0.webp",
+        "work_result_1.webp"
+      ],
+      "duration": 8,
+      "fps": 12
+    },
+    "work_success": {
+      "files": [
+        "work_success_0.webp",
+        "work_success_1.webp"
+      ],
+      "duration": 8,
+      "fps": 12
+    },
+    "work_error": {
+      "files": [
+        "work_error_0.webp",
+        "work_error_1.webp"
+      ],
+      "duration": 8,
+      "fps": 12
+    },
+    "act_doze_wake": {
+      "files": [
+        "act_doze_wake_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_mirror": {
+      "files": [
+        "act_mirror_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_code": {
+      "files": [
+        "act_code_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_knock": {
+      "files": [
+        "act_knock_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_curtsy": {
+      "files": [
+        "act_curtsy_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_fan": {
+      "files": [
+        "act_fan_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_brush_teeth": {
+      "files": [
+        "act_brush_teeth_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_hum": {
+      "files": [
+        "act_hum_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_nap": {
+      "files": [
+        "act_nap_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_sneak_snack": {
+      "files": [
+        "act_sneak_snack_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_note": {
+      "files": [
+        "act_note_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_outfit_try": {
+      "files": [
+        "act_outfit_try_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_stretch": {
+      "files": [
+        "act_stretch_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_squish": {
+      "files": [
+        "act_squish_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_spin": {
+      "files": [
+        "act_spin_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_startled": {
+      "files": [
+        "act_startled_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_tail_pat": {
+      "files": [
+        "act_tail_pat_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "act_yawn": {
+      "files": [
+        "act_yawn_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "bal_frown": {
+      "files": [
+        "bal_frown_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "bal_empty": {
+      "files": [
+        "bal_empty_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "bal_normal": {
+      "files": [
+        "bal_normal_0.webp"
+      ],
+      "duration": 8.0,
+      "fps": 9.0,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "bal_zero": {
+      "files": [
+        "bal_zero_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "bal_jingling": {
+      "files": [
+        "bal_jingling_0.webp"
+      ],
+      "duration": 8.0,
+      "fps": 9.0,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "bal_full": {
+      "files": [
+        "bal_full_0.webp"
+      ],
+      "duration": 8.0,
+      "fps": 9.0,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_breakfast": {
+      "files": [
+        "eat_breakfast_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_dinner": {
+      "files": [
+        "eat_dinner_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_icecream": {
+      "files": [
+        "eat_icecream_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_crab": {
+      "files": [
+        "eat_crab_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_hotpot": {
+      "files": [
+        "eat_hotpot_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_lunch": {
+      "files": [
+        "eat_lunch_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_noodles": {
+      "files": [
+        "eat_noodles_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_rice": {
+      "files": [
+        "eat_rice_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_snack": {
+      "files": [
+        "eat_snack_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_tanghulu": {
+      "files": [
+        "eat_tanghulu_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "eat_watermelon": {
+      "files": [
+        "eat_watermelon_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "fireworks": {
+      "files": [
+        "fireworks_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_balloon": {
+      "files": [
+        "play_balloon_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_animals": {
+      "files": [
+        "play_animals_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_bubbles": {
+      "files": [
+        "play_bubbles_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "move_crab": {
+      "files": [
+        "move_crab_0.webp",
+        "move_crab_1.webp"
+      ],
+      "duration": 7.92,
+      "fps": 12.12
+    },
+    "move_run": {
+      "files": [
+        "move_run_0.webp",
+        "move_run_1.webp"
+      ],
+      "duration": 7.92,
+      "fps": 12.12
+    },
+    "play_car": {
+      "files": [
+        "play_car_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_butterflies": {
+      "files": [
+        "play_butterflies_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_cards": {
+      "files": [
+        "play_cards_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_cube": {
+      "files": [
+        "play_cube_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_dove": {
+      "files": [
+        "play_dove_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_flute": {
+      "files": [
+        "play_flute_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_gamer_rage": {
+      "files": [
+        "play_gamer_rage_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_gemini_stars": {
+      "files": [
+        "play_gemini_stars_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_gomoku": {
+      "files": [
+        "play_gomoku_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_gift": {
+      "files": [
+        "play_gift_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_idol_dance": {
+      "files": [
+        "play_idol_dance_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_juggle": {
+      "files": [
+        "play_juggle_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_kite": {
+      "files": [
+        "play_kite_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_pet_cat": {
+      "files": [
+        "play_pet_cat_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_magic_flower": {
+      "files": [
+        "play_magic_flower_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_shuttlecock": {
+      "files": [
+        "play_shuttlecock_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_pop_orb": {
+      "files": [
+        "play_pop_orb_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_rocking_horse": {
+      "files": [
+        "play_rocking_horse_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_swing_dance": {
+      "files": [
+        "play_swing_dance_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_top": {
+      "files": [
+        "play_top_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_swing": {
+      "files": [
+        "play_swing_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_violin": {
+      "files": [
+        "play_violin_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_waltz": {
+      "files": [
+        "play_waltz_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "play_watergun": {
+      "files": [
+        "play_watergun_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_chongyang": {
+      "files": [
+        "sea_chongyang_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_chrysanthemum": {
+      "files": [
+        "sea_chrysanthemum_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_dumpling": {
+      "files": [
+        "sea_dumpling_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_christmas": {
+      "files": [
+        "sea_christmas_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_fu": {
+      "files": [
+        "sea_fu_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_ghost": {
+      "files": [
+        "sea_ghost_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_hongbao": {
+      "files": [
+        "sea_hongbao_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_laba": {
+      "files": [
+        "sea_laba_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_mooncake": {
+      "files": [
+        "sea_mooncake_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_niangao": {
+      "files": [
+        "sea_niangao_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_pumpkin": {
+      "files": [
+        "sea_pumpkin_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_lion_dance": {
+      "files": [
+        "sea_lion_dance_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_qingtuan": {
+      "files": [
+        "sea_qingtuan_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_qixi": {
+      "files": [
+        "sea_qixi_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_leaves": {
+      "files": [
+        "sea_leaves_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_river_lantern": {
+      "files": [
+        "sea_river_lantern_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_sky_lantern": {
+      "files": [
+        "sea_sky_lantern_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_zongzi": {
+      "files": [
+        "sea_zongzi_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_tangyuan": {
+      "files": [
+        "sea_tangyuan_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "sea_snowman": {
+      "files": [
+        "sea_snowman_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "txt_deep_think": {
+      "files": [
+        "txt_deep_think_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "txt_what_eat": {
+      "files": [
+        "txt_what_eat_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "whisper_daydream": {
+      "files": [
+        "whisper_daydream_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "whisper_screen": {
+      "files": [
+        "whisper_screen_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    },
+    "whisper_wipe": {
+      "files": [
+        "whisper_wipe_0.webp"
+      ],
+      "duration": 7.92,
+      "fps": 9.09,
+      "cols": 9,
+      "rows": 8,
+      "framesPerSheet": 72,
+      "frames": 72,
+      "frameW": 450,
+      "frameH": 300,
+      "pack": "ext106"
+    }
+  }
+}

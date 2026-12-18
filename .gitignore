@@ -1,0 +1,22 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime logs, auto-compiled Windows pet host binary & personal local state (affinity, API keys, eggs)
+*.log
+gemini-loop/prefs.json
+gemini-loop/prefs.json.bak
+gemini-loop/floating-pet-win.exe
+gemini-loop/.floating-pet-win.sha256
+gemini-loop/floating-pet.pid
+gemini-loop/last-agy-bin.txt
+gemini-loop/*.tmp-*
+gemini-loop/*.tmp.exe
+*.bleve/
+gemini-loop/docs/index.bleve/
+
+# Legacy / backup large media not needed at runtime
+gemini-loop/webm/
+gemini-loop/plates/backup-fractal/
+themes/custom/bg_5s_backup.mp4

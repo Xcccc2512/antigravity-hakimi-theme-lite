@@ -1,0 +1,42 @@
+name: 🐛 Bug 反馈与配置诊断上报 / Bug Report & Diagnostics
+description: 上报异常、报错或兼容问题（可直接通过桌宠「设置 → 反馈 Bug / 上传诊断信息」一键自动预填，方便仓库整理与 Fuse 排查）
+title: "[Bug]: "
+labels: ["bug", "user-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！你也可以直接在哈基米桌宠的 **设置 → 🐛 反馈 Bug / 上传诊断信息** 中一键自动生成并预填本表单（已自动脱敏 API Key 与本地用户名路径）。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 操作系统 / OS
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 主题版本号 / Theme Version
+      placeholder: "例如 v10.63"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / Description & Reproduction
+      description: 简述发生了什么，支持直接粘贴截图。
+      placeholder: "例：在 Windows 下窗口右上角按钮背景发白..."
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: 脱敏配置与运行日志 / Sanitized Diagnostic Bundle (`hakimi-bug-report-v1`)
+      description: 粘贴桌宠自动复制的诊断 JSON / Markdown（已脱敏，不含 API Key 或个人路径）
+      render: markdown
